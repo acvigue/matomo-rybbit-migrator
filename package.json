@@ -1,0 +1,21 @@
+{
+    "name": "matomo-import",
+    "version": "1.0.0",
+    "description": "Import tool to migrate data from Matomo to Rybbit",
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "dev": "tsc && node dist/index.js"
+    },
+    "dependencies": {
+        "@clickhouse/client": "1.11.1",
+        "mysql2": "^3.11.5",
+        "dotenv": "^16.5.0",
+        "js-inet": "^0.2.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.14.8",
+        "typescript": "^5.8.3"
+    }
+}
